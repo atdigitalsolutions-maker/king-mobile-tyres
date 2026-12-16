@@ -12,7 +12,8 @@ export default function LocationDirectory() {
         <p className="text-gray-400 text-center mb-10 text-sm sm:text-base">
           Click any town or district below for 24/7 local mobile tyre fitting & roadside call-out (0131 322 1736)
         </p>
-        <div className="space-y-10">
+        <div className="mb-12 bg-slate-900 border-slate-800 border rounded-xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4"><div><h3 className="text-lg font-bold text-white">Tyre Safety Guides &amp; Mobile Services</h3><p className="text-gray-400 text-sm">Read our guides on UK 1.6mm tread law, BSAU159 puncture repairs, run-flats, and locking wheel nut removal.</p></div><Link to="/guides" className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-5 py-2.5 rounded-xl text-sm whitespace-nowrap">Browse Guides &amp; Services</Link></div>
+          <div className="space-y-10">
           {regions.map((region) => (
             <div key={region}>
               <h3 className="text-lg font-bold text-emerald-400 mb-3 border-b border-slate-800 pb-2">
