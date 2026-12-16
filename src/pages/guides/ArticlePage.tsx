@@ -94,7 +94,7 @@ export default function ArticlePage() {
         <div className="bg-slate-950 text-white rounded-xl p-8 text-center mb-12">
           <h2 className="text-2xl font-extrabold mb-2">Need Urgent Mobile Tyre Help in Edinburgh & The Lothians?</h2>
           <p className="text-gray-300 text-sm mb-6 max-w-xl mx-auto">
-            Our mobile fitting vans arrive in 45-60 minutes with budget, mid-range, and premium tyres ready to fit on-site.
+            Our mobile fitting vans arrive in 45-60 minutes with car, EV, run-flat, and commercial van tyres ready to fit on-site.
           </p>
           <a href="tel:01313221736" className="inline-block bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-8 py-3.5 rounded-xl text-base">
             Call Dispatch Now: 0131 322 1736

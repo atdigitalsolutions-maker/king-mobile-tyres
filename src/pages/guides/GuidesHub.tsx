@@ -5,10 +5,10 @@ import { locationMicrosites } from "../../data/locations";
 
 export default function GuidesHub() {
   useEffect(() => {
-    document.title = "Mobile Tyre Services & UK Tyre Safety Guides | King Mobile Tyres Edinburgh";
+    document.title = "Mobile Tyre Services & Tyre Safety Guides | King Mobile Tyres Edinburgh";
     const meta = document.querySelector('meta[name="description"]');
     if (meta) {
-      meta.setAttribute("content", "Explore 24/7 emergency mobile tyre fitting, BSAU159 puncture repairs, locking wheel nut removal, and UK tyre tread law guides from King Mobile Tyres.");
+      meta.setAttribute("content", "Explore 24/7 emergency mobile tyre fitting, EV tyre fitting, commercial van tyres, all-season guides, and puncture repair advice from King Mobile Tyres.");
     }
   }, []);
 
@@ -35,13 +35,13 @@ export default function GuidesHub() {
       <section className="bg-slate-950 text-white py-14 px-4">
         <div className="max-w-6xl mx-auto">
           <span className="inline-block bg-emerald-600/20 text-emerald-300 border-emerald-500/30 border px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-4">
-            Expert Advice &amp; Mobile Services
+            Expert Advice &amp; Specialist Mobile Services
           </span>
           <h1 className="text-3xl sm:text-5xl font-extrabold mb-4">
-            Mobile Tyre Services &amp; UK Tyre Safety Guides
+            Mobile Tyre Services &amp; Tyre Safety Guides
           </h1>
           <p className="text-gray-300 max-w-2xl text-base sm:text-lg">
-            In-depth guides on emergency mobile tyre replacement, British Standard puncture repairs, locking wheel nut extraction, and UK legal tyre requirements across Edinburgh & The Lothians.
+            In-depth guides on 24/7 emergency tyre replacement, Electric Vehicle (EV) tyres, commercial van fleets, seasonal tyres, and safety laws across Edinburgh & The Lothians.
           </p>
         </div>
       </section>
