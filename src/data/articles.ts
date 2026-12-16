@@ -1,6 +1,6 @@
 export interface ContentArticle {
   slug: string;
-  category: "Core Service" | "Tyre Advice & Law" | "Specialist Guides";
+  category: "Core Service" | "Tyre Advice & Law" | "Specialist Guides" | "Local Road Guides";
   title: string;
   metaTitle: string;
   metaDescription: string;
@@ -107,6 +107,126 @@ export const siteArticles: ContentArticle[] = [
     ]
   },
   {
+    slug: "local-corridor-breakdown-guide",
+    category: "Local Road Guides",
+    title: "A720 Edinburgh City Bypass, M8 & A1 Roadside Tyre Guide",
+    metaTitle: "A720 Edinburgh City Bypass, M8 & A1 Roadside Tyre Guide | King Mobile Tyres",
+    metaDescription: "Rapid 24/7 mobile tyre fitting and roadside safety steps for breakdowns along the A720 City Bypass, M8 Livingston, and A1 East Lothian. Call King Mobile Tyres 24/7 on 0131 322 1736.",
+    readTime: "4 min read",
+    summary: "Rapid 24/7 mobile tyre fitting and roadside safety steps for breakdowns along the A720 City Bypass, M8 Livingston, and A1 East Lothian.",
+    sections: [
+      {
+        heading: "Safe Stopping Procedure on Major Edinburgh Routes",
+        body: "The A720 Edinburgh City Bypass—especially around Sheriffhall, Straiton, Dreghorn, and Gogarburn—carries heavy commuter traffic with limited hard-shoulder space. If you pick up a puncture, exit at the nearest junction onto a safe local road or retail park before stopping."
+      },
+      {
+        heading: "24/7 Mobile Van Dispatch Across Edinburgh & The Lothians",
+        body: "Switch on your hazard lights, stay clear of live traffic lanes, and call King Mobile Tyres on 0131 322 1736. Our mobile vans reach Edinburgh, Leith, Livingston, Dalkeith, and Musselburgh in 45 to 60 minutes."
+      }
+    ],
+    faqs: [
+      {
+        question: "Can you replace tyres on a dual carriageway or motorway hard shoulder?",
+        answer: "We assess roadside safety on arrival. Where a hard shoulder is narrow or unsafe, we coordinate safe relocation to the nearest exit slip road or service area before fitting."
+      },
+      {
+        question: "Do you operate late at night and on bank holidays?",
+        answer: "Yes. Our emergency mobile tyre technicians work 24 hours a day, 7 days a week across Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington."
+      }
+    ]
+  },
+  {
+    slug: "budget-vs-mid-range-vs-premium-tyres",
+    category: "Tyre Advice & Law",
+    title: "Budget vs. Mid-Range vs. Premium Tyres: Which Should You Choose?",
+    metaTitle: "Budget vs Mid-Range vs Premium Tyres Comparison | King Mobile Tyres",
+    metaDescription: "Compare budget, mid-range, and premium tyre brands (Michelin, Continental, Pirelli, Hankook, Kumho) for braking distance, mileage, and fuel economy.",
+    readTime: "5 min read",
+    summary: "Choosing between economy, mid-range, and flagship premium tyres affects wet stopping distances, cabin noise, fuel consumption, and how many miles you get before your next replacement.",
+    sections: [
+      {
+        heading: "Budget Tyres: Best for Low-Mileage City Driving",
+        body: "Budget tyres meet all legal safety certifications and offer the lowest upfront price, making them practical for low-mileage town runabouts or vehicles being prepared for sale. However, harder rubber compounds typically wear faster and have longer wet braking distances."
+      },
+      {
+        heading: "Mid-Range Tyres: The Best Value All-Rounder",
+        body: "Brands such as Hankook, Kumho, Falken, Toyo, and Avon deliver roughly 85% to 90% of premium wet-grip performance and tread longevity at a significantly lower price point—making them our most popular choice for daily commuters in Edinburgh & The Lothians."
+      },
+      {
+        heading: "Premium Tyres: Maximum Wet Grip, Silence & Longevity",
+        body: "Flagship tyres from Michelin, Continental, Pirelli, Bridgestone, and Goodyear feature advanced silica compounds and reinforced carcass designs that stop metres shorter in heavy rain and regularly last 25% to 35% longer than budget alternatives."
+      }
+    ],
+    faqs: [
+      {
+        question: "Do you carry budget, mid-range, and premium tyres on your vans?",
+        answer: "Yes. We stock all three price tiers so you can choose the exact brand and budget that suits your vehicle on 0131 322 1736."
+      },
+      {
+        question: "Are premium tyres worth the extra cost for high-mileage drivers?",
+        answer: "Yes. Because premium tyres last longer and offer lower rolling resistance for better fuel or battery economy, their cost per mile is often lower than replacing budget tyres twice."
+      }
+    ]
+  },
+  {
+    slug: "tpms-warning-light-valve-guide",
+    category: "Tyre Advice & Law",
+    title: "TPMS Warning Light & Tyre Pressure Sensor Replacement Guide",
+    metaTitle: "TPMS Warning Light & Sensor Replacement Guide | King Mobile Tyres",
+    metaDescription: "Tyre Pressure Monitoring System (TPMS) light flashing or staying on? Learn what causes TPMS faults and how our mobile vans reset and replace sensors.",
+    readTime: "4 min read",
+    summary: "Modern vehicles fitted with a Tyre Pressure Monitoring System (TPMS) alert you whenever tyre pressure drops by 20% or more—or when an internal wheel sensor battery fails.",
+    sections: [
+      {
+        heading: "Solid TPMS Light vs. Flashing TPMS Light",
+        body: "A solid amber horseshoe warning icon means one or more tyres has lost air pressure due to a slow puncture or cold weather drop. A flashing TPMS light for 60 to 90 seconds at startup indicates a sensor fault, dead internal battery, or communication error."
+      },
+      {
+        heading: "Mobile TPMS Sensor Programming & Service Kits",
+        body: "TPMS valve stems corrode over time and internal lithium batteries typically last 5 to 7 years. Our mobile vans carry universal programmable TPMS sensors, replacement aluminium valve stems, and OBD diagnostic tools to pair new sensors to your vehicle on-site."
+      }
+    ],
+    faqs: [
+      {
+        question: "Will a faulty TPMS warning light fail an annual inspection?",
+        answer: "Yes. Under UK MOT and British Standard BSAU159, an illuminated TPMS malfunction warning light on vehicles registered from 2012 onwards is a test failure."
+      },
+      {
+        question: "Can you replace a snapped TPMS valve stem without replacing the whole sensor?",
+        answer: "In most cases yes—we carry TPMS service kits with new valve cores, seals, and collars to rebuild corroded stems quickly."
+      }
+    ]
+  },
+  {
+    slug: "pothole-tyre-damage-wheel-balancing",
+    category: "Tyre Advice & Law",
+    title: "Pothole Tyre Damage, Sidewall Bulges & Wheel Balancing Guide",
+    metaTitle: "Pothole Tyre Damage & Wheel Balancing Guide | King Mobile Tyres",
+    metaDescription: "Hit a deep pothole in Edinburgh? Learn how to spot hidden sidewall bulges, rim dents, and wheel balance vibrations before a blowout occurs.",
+    readTime: "4 min read",
+    summary: "Striking a sharp pothole or kerb pinches the tyre sidewall against the alloy rim, frequently snapping internal polyester cords even when the outer rubber does not immediately deflate.",
+    sections: [
+      {
+        heading: "How to Spot an Egg-Shaped Sidewall Bulge",
+        body: "After hitting a pothole along the A720 City Bypass, M8, M9 and A1, inspect both the outer and inner sidewalls of your tyres. An egg-shaped lump or bubble means air pressure is pushing through broken internal cords—a high-risk blowout hazard that cannot be repaired."
+      },
+      {
+        heading: "Steering Wheel Vibration & Knocked-Off Balance Weights",
+        body: "Heavy impacts often knock adhesive balance weights off the inside of your alloy wheel, causing noticeable steering wheel shake between 50 mph and 70 mph. Every King Mobile Tyres mobile fitting includes precision digital wheel balancing."
+      }
+    ],
+    faqs: [
+      {
+        question: "Can a tyre with a sidewall bulge be driven slowly?",
+        answer: "No. Sidewall bulges can rupture suddenly at any speed. Book a mobile tyre replacement at your home or workplace immediately."
+      },
+      {
+        question: "Can I claim pothole tyre damage from the local council?",
+        answer: "Yes, in many cases. Take clear photos of the pothole with a ruler or shoe for scale, note the exact road location, and keep your itemised mobile tyre invoice as proof of repair cost."
+      }
+    ]
+  },
+  {
     slug: "ev-tyre-fitting-guide",
     category: "Specialist Guides",
     title: "Electric Vehicle (EV) Mobile Tyre Fitting in Edinburgh & The Lothians",
@@ -187,7 +307,7 @@ export const siteArticles: ContentArticle[] = [
       },
       {
         heading: "Priority Roadside & Depot Dispatch Along the A720 City Bypass, M8, M9 and A1",
-        body: "Whether a driver suffers a blowout during morning deliveries or needs worn tyres replaced between shifts, our mobile vans cover Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington with rapid response times and digital VAT invoices for straightforward fleet accounting."
+        body: "Whether a driver suffers a blowout during morning deliveries or needs worn tyres replaced between shifts, our mobile vans cover Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington with rapid response times and digital invoices for straightforward fleet accounting."
       },
       {
         heading: "Preventative Fleet Tread & Pressure Checks",
@@ -196,12 +316,41 @@ export const siteArticles: ContentArticle[] = [
     ],
     faqs: [
       {
-        question: "Do you provide VAT invoices for business and fleet accounts?",
-        answer: "Yes. Full itemised VAT receipts and fleet invoices are issued immediately upon completion of every job."
+        question: "Do you provide itemised invoices for business and fleet accounts?",
+        answer: "Yes. Full itemised receipts and fleet invoices are issued immediately upon completion of every job."
       },
       {
         question: "Can you fit tyres at our commercial yard or warehouse early in the morning?",
         answer: "Yes, we offer flexible 24/7 scheduling so tyres can be fitted before your drivers start their morning routes across Edinburgh & The Lothians."
+      }
+    ]
+  },
+  {
+    slug: "caravan-motorhome-tyre-fitting",
+    category: "Specialist Guides",
+    title: "Motorhome, Campervan & Caravan Mobile Tyre Fitting in Edinburgh & Lothians",
+    metaTitle: "Motorhome, Campervan & Caravan Mobile Tyre Fitting in Edinburgh & Lothians | King Mobile Tyres",
+    metaDescription: "Prepare for NC500 and Highland touring with fresh CP-rated motorhome and caravan tyres fitted at your Edinburgh or Lothian address. Call King Mobile Tyres on 0131 322 1736 for on-site fitting.",
+    readTime: "4 min read",
+    summary: "Prepare for NC500 and Highland touring with fresh CP-rated motorhome and caravan tyres fitted at your Edinburgh or Lothian address.",
+    sections: [
+      {
+        heading: "Why Caravan & Motorhome Tyres Age Before Wearing Out",
+        body: "Because leisure vehicles spend months parked stationary, UV exposure and static weight cause sidewall cracking long before the tread wears down to 1.6mm. Tyre safety clubs recommend replacing caravan and motorhome tyres at 5 years old and never exceeding 7 years."
+      },
+      {
+        heading: "How to Check Your Tyre's 4-Digit DOT Manufacture Date",
+        body: "Look for the oval DOT stamp on your tyre sidewall ending in four digits—for example, '1821' means the tyre was manufactured in week 18 of 2021. We supply and fit fresh CP-rated camping tyres and high-load trailer tyres at your home or storage site across Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington."
+      }
+    ],
+    faqs: [
+      {
+        question: "Do I need special CP-rated tyres for a motorhome?",
+        answer: "Yes. Camping Pneu (CP) tyres are specifically engineered with stiffer sidewalls to handle higher rear-axle loads and prolonged stationary parking."
+      },
+      {
+        question: "Can you fit tyres at a secure caravan storage compound?",
+        answer: "Yes, as long as there is safe vehicle access around the caravan or motorhome, our mobile fitting van can complete the work on-site."
       }
     ]
   },
@@ -285,6 +434,35 @@ export const siteArticles: ContentArticle[] = [
       {
         question: "Where else can I find my tyre size if the sidewall is scuffed?",
         answer: "Check the sticker inside your driver's door frame, inside your fuel filler flap, or in your vehicle handbook."
+      }
+    ]
+  },
+  {
+    slug: "mobile-tyre-fitting-cost-guide",
+    category: "Core Service",
+    title: "How Much Does Mobile Tyre Fitting Cost in Edinburgh & The Lothians?",
+    metaTitle: "Mobile Tyre Fitting Prices & Cost Guide Edinburgh | King Mobile Tyres",
+    metaDescription: "Transparent pricing breakdown for 24/7 mobile tyre fitting, puncture repairs, and locking wheel nut removal in Edinburgh & The Lothians. No hidden call-out fees.",
+    readTime: "4 min read",
+    summary: "Many drivers assume having a tyre technician come to their driveway or roadside costs far more than visiting a high-street depot. Here is how all-inclusive mobile pricing works.",
+    sections: [
+      {
+        heading: "All-Inclusive Fitting vs. Hidden Depot Extras",
+        body: "Fixed tyre garages frequently advertise a low base tyre price and then add separate charges for new valves, wheel balancing, environmental casing disposal, and VAT at the counter. King Mobile Tyres quotes an all-inclusive price upfront covering the tyre, mobile call-out to Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington, new valve, digital wheel balancing, and old tyre disposal."
+      },
+      {
+        heading: "Daytime Appointments vs. Late-Night Emergency Call-Outs",
+        body: "Booking a scheduled daytime slot at your home or office offers our lowest fitting rates, while out-of-hours night and bank-holiday emergency dispatches along the A720 City Bypass, M8, M9 and A1 carry a transparent emergency call-out rate agreed before we dispatch."
+      }
+    ],
+    faqs: [
+      {
+        question: "Do I pay anything before the technician arrives?",
+        answer: "For standard in-stock tyre sizes, you only pay once your new tyre is fitted, balanced, and pressure-checked on your vehicle."
+      },
+      {
+        question: "Can I pay by card or contactless at the roadside?",
+        answer: "Yes. Every mobile fitting van carries a contactless card terminal accepting Visa, Mastercard, Apple Pay, and Google Pay."
       }
     ]
   }
