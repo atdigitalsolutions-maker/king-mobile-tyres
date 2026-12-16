@@ -1,0 +1,8 @@
+export const recentJobsList = [
+  { area: "Morningside", locationDetail: "EH10 Comiston Road", tyresFitted: "2x Michelin Pilot Sport 4S (255/35 R19)", vehicle: "BMW M340i xDrive", responseTime: "40 mins", notes: "Touchless alloy-safe fitting of OEM star-marked performance tyres on residential driveway." },
+  { area: "Stockbridge", locationDetail: "EH4 Raeburn Place", tyresFitted: "2x Pirelli Scorpion All Season SF2 (275/45 R20)", vehicle: "Range Rover Sport", responseTime: "45 mins", notes: "XL-rated 4x4 SUV tyres fitted and digitally balanced outside customer townhouse." },
+  { area: "Barnton", locationDetail: "EH4 Queensferry Road", tyresFitted: "2x Hankook iON evo EV (235/45 R19)", vehicle: "Tesla Model Y", responseTime: "38 mins", notes: "Fitted acoustic foam EV tyres using dedicated battery lifting pads." },
+  { area: "Dalkeith", locationDetail: "EH22 Eskbank", tyresFitted: "1x Bridgestone Potenza S001 RFT (225/45 R18)", vehicle: "Mercedes-Benz C220d", responseTime: "42 mins", notes: "Run-flat replacement and TPMS pressure reset completed at home." },
+  { area: "North Berwick", locationDetail: "EH39 Dirleton Avenue", tyresFitted: "1x Alloy-Safe Locking Nut Removal", vehicle: "Audi Q5 S Line", responseTime: "35 mins", notes: "Extracted over-tightened security bolt with zero damage to 20-inch diamond-cut rim." },
+  { area: "Livingston", locationDetail: "EH54 Murieston", tyresFitted: "2x Continental SportContact 7 (245/40 R18)", vehicle: "Porsche Cayman", responseTime: "48 mins", notes: "Precision torque-calibrated rear tyre replacement on private driveway." }
+];
