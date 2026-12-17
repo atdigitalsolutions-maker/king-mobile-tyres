@@ -1,3 +1,10 @@
+import GuidesHub from '../pages/guides/GuidesHub';
+import ArticlePage from '../pages/guides/ArticlePage';
+import AboutPage from '../pages/trust/AboutPage';
+import RecentJobsPage from '../pages/trust/RecentJobsPage';
+import PrivacyPage from '../pages/trust/PrivacyPage';
+import TermsPage from '../pages/trust/TermsPage';
+import TyreCalculatorPage from '../pages/tools/TyreCalculatorPage';
 import LocationMicrosite from "../pages/LocationMicrosite";
 import type { RouteObject } from "react-router-dom";
 import { lazy } from "react";
@@ -40,6 +47,34 @@ const routes: RouteObject[] = [
   {
     path: "/areas/:slug",
     element: <AreaPage />,
+  },
+  {
+    path: '/guides',
+    element: <GuidesHub />,
+  },
+  {
+    path: '/guides/:slug',
+    element: <ArticlePage />,
+  },
+  {
+    path: '/tools/tyre-size-calculator',
+    element: <TyreCalculatorPage />,
+  },
+  {
+    path: '/about',
+    element: <AboutPage />,
+  },
+  {
+    path: '/recent-jobs',
+    element: <RecentJobsPage />,
+  },
+  {
+    path: '/privacy-policy',
+    element: <PrivacyPage />,
+  },
+  {
+    path: '/terms',
+    element: <TermsPage />,
   },
   {
     path: "*",
