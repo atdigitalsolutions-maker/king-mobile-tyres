@@ -1,9 +1,6 @@
 import GuidesHub from '../pages/guides/GuidesHub';
 import GuideArticlePage from '../pages/guides/ArticlePage';
-import AboutPage from '../pages/trust/AboutPage';
 import RecentJobsPage from '../pages/trust/RecentJobsPage';
-import PrivacyPage from '../pages/trust/PrivacyPage';
-import TermsPage from '../pages/trust/TermsPage';
 import TyreCalculatorPage from '../pages/tools/TyreCalculatorPage';
 import LocationMicrosite from "../pages/LocationMicrosite";
 import type { RouteObject } from "react-router-dom";
@@ -23,9 +20,6 @@ const routes: RouteObject[] = [
   { path: '/guides', element: <GuidesHub /> },
   { path: '/guides/:slug', element: <GuideArticlePage /> },
   { path: '/tools/tyre-size-calculator', element: <TyreCalculatorPage /> },
-  { path: '/about', element: <AboutPage /> },
-  { path: '/privacy-policy', element: <PrivacyPage /> },
-  { path: '/terms', element: <TermsPage /> },
   {
     path: "/",
     element: <Home />,
