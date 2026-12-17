@@ -1,5 +1,5 @@
 import GuidesHub from '../pages/guides/GuidesHub';
-import ArticlePage from '../pages/guides/ArticlePage';
+import GuideArticlePage from '../pages/guides/ArticlePage';
 import AboutPage from '../pages/trust/AboutPage';
 import RecentJobsPage from '../pages/trust/RecentJobsPage';
 import PrivacyPage from '../pages/trust/PrivacyPage';
@@ -22,6 +22,34 @@ const routes: RouteObject[] = [
   {
     path: "/",
     element: <Home />,
+  },
+  {
+    path: '/guides',
+    element: <GuidesHub />,
+  },
+  {
+    path: '/guides/:slug',
+    element: <GuideArticlePage />,
+  },
+  {
+    path: '/tools/tyre-size-calculator',
+    element: <TyreCalculatorPage />,
+  },
+  {
+    path: '/about',
+    element: <AboutPage />,
+  },
+  {
+    path: '/recent-jobs',
+    element: <RecentJobsPage />,
+  },
+  {
+    path: '/privacy-policy',
+    element: <PrivacyPage />,
+  },
+  {
+    path: '/terms',
+    element: <TermsPage />,
   },
   { path: "/:slug", element: <LocationMicrosite /> },
   {
@@ -54,7 +82,7 @@ const routes: RouteObject[] = [
   },
   {
     path: '/guides/:slug',
-    element: <ArticlePage />,
+    element: <GuideArticlePage />,
   },
   {
     path: '/tools/tyre-size-calculator',
