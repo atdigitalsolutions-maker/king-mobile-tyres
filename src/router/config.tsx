@@ -19,37 +19,16 @@ const AreasPage = lazy(() => import("@/pages/areas/page"));
 const AreaPage = lazy(() => import("@/pages/area/page"));
 
 const routes: RouteObject[] = [
+  { path: '/recent-jobs', element: <RecentJobsPage /> },
+  { path: '/guides', element: <GuidesHub /> },
+  { path: '/guides/:slug', element: <GuideArticlePage /> },
+  { path: '/tools/tyre-size-calculator', element: <TyreCalculatorPage /> },
+  { path: '/about', element: <AboutPage /> },
+  { path: '/privacy-policy', element: <PrivacyPage /> },
+  { path: '/terms', element: <TermsPage /> },
   {
     path: "/",
     element: <Home />,
-  },
-  {
-    path: '/guides',
-    element: <GuidesHub />,
-  },
-  {
-    path: '/guides/:slug',
-    element: <GuideArticlePage />,
-  },
-  {
-    path: '/tools/tyre-size-calculator',
-    element: <TyreCalculatorPage />,
-  },
-  {
-    path: '/about',
-    element: <AboutPage />,
-  },
-  {
-    path: '/recent-jobs',
-    element: <RecentJobsPage />,
-  },
-  {
-    path: '/privacy-policy',
-    element: <PrivacyPage />,
-  },
-  {
-    path: '/terms',
-    element: <TermsPage />,
   },
   { path: "/:slug", element: <LocationMicrosite /> },
   {
@@ -75,34 +54,6 @@ const routes: RouteObject[] = [
   {
     path: "/areas/:slug",
     element: <AreaPage />,
-  },
-  {
-    path: '/guides',
-    element: <GuidesHub />,
-  },
-  {
-    path: '/guides/:slug',
-    element: <GuideArticlePage />,
-  },
-  {
-    path: '/tools/tyre-size-calculator',
-    element: <TyreCalculatorPage />,
-  },
-  {
-    path: '/about',
-    element: <AboutPage />,
-  },
-  {
-    path: '/recent-jobs',
-    element: <RecentJobsPage />,
-  },
-  {
-    path: '/privacy-policy',
-    element: <PrivacyPage />,
-  },
-  {
-    path: '/terms',
-    element: <TermsPage />,
   },
   {
     path: "*",
