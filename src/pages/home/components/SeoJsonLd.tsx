@@ -220,9 +220,7 @@ export default function SeoJsonLd() {
   return (
     <>
       {schemas.map((schema, i) => (
-        <script key={i} type="application/ld+json">
-          {JSON.stringify(schema)}
-        </script>
+        
       ))}
     </>
   );
