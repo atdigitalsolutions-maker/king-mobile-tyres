@@ -36,8 +36,6 @@ const articlesListSchema = {
 
 export default function ArticlesSeoJsonLd() {
   return (
-    <script type="application/ld+json">
-      {JSON.stringify(articlesListSchema)}
-    </script>
+    
   );
 }

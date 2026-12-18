@@ -60,12 +60,8 @@ export default function ArticleSeoJsonLd({ article }: Props) {
 
   return (
     <>
-      <script type="application/ld+json">
-        {JSON.stringify(articleSchema)}
-      </script>
-      <script type="application/ld+json">
-        {JSON.stringify(breadcrumbSchema)}
-      </script>
+      
+      
     </>
   );
 }

@@ -140,9 +140,7 @@ export default function AreaPage() {
   return (
     <div className="w-full min-w-[320px] bg-white">
       {/* JSON-LD */}
-      <script type="application/ld+json">
-        {JSON.stringify(schema)}
-      </script>
+      
 
       {/* Hero */}
       <section className="relative w-full bg-slate-950 pt-32 pb-16 md:pt-40 md:pb-24">
