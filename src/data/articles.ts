@@ -71,7 +71,7 @@ export const siteArticles: ContentArticle[] = [
     readTime: "4 min read",
     summary: "Rapid 24/7 mobile tyre fitting and roadside safety steps for breakdowns along the A720 City Bypass, M8 Livingston, and A1 East Lothian.",
     sections: [
-      { heading: "Safe Stopping Procedure on Major Edinburgh Routes", body: "The A720 Edinburgh City Bypass—especially around Sheriffhall, Straiton, Dreghorn, and Gogarburn—carries heavy commuter traffic with limited hard-shoulder space. Exit at the nearest junction onto a safe local road before stopping." },
+      { heading: "Safe Stopping Procedure on Major Edinburgh Routes", body: "The A720 Edinburgh City Bypass - especially around Sheriffhall, Straiton, Dreghorn, and Gogarburn - carries heavy commuter traffic with limited hard-shoulder space. Exit at the nearest junction onto a safe local road before stopping." },
       { heading: "24/7 Mobile Van Dispatch Across Edinburgh & The Lothians", body: "Switch on your hazard lights, stay clear of live traffic lanes, and call King Mobile Tyres on 0131 322 1736. Our mobile vans reach Edinburgh, Leith, Livingston, Dalkeith, and Musselburgh in 45 to 60 minutes." }
     ],
     faqs: [
@@ -120,7 +120,7 @@ export const siteArticles: ContentArticle[] = [
     summary: "Choosing the right tyre compound for Scottish winter ice, slush, freezing rain and sub-zero mornings dramatically shortens stopping distances and extends tread life.",
     sections: [
       { heading: "How Temperature & Compound Affect Stopping Distance", body: "Standard summer tyres stiffen in cold conditions, whereas high-silica all-season and winter compounds stay flexible for shorter wet and cold braking." },
-      { heading: "Why All-Season Tyres Are Growing in Popularity", body: "Three-peak mountain snowflake (3PMSF) all-season tyres combine warm-weather stability with deep water-clearing channels—eliminating seasonal swaps." }
+      { heading: "Why All-Season Tyres Are Growing in Popularity", body: "Three-peak mountain snowflake (3PMSF) all-season tyres combine warm-weather stability with deep water-clearing channels - eliminating seasonal swaps." }
     ],
     faqs: [
       { question: "Can I drive on all-season tyres all year round?", answer: "Yes. All-season tyres are engineered to handle both warm summer roads and cold wet winter commutes." }
@@ -154,7 +154,7 @@ export const siteArticles: ContentArticle[] = [
       { heading: "Why Leisure & 4x4 Tyres Need Regular Inspection", body: "Stationary parking, UV exposure, and heavy axle loads stress sidewalls over time. We supply and fit fresh CP-rated camping tyres and heavy-duty 4x4 tyres across Edinburgh, Leith, Livingston, Dalkeith, Musselburgh, Bathgate, Penicuik and Haddington." }
     ],
     faqs: [
-      { question: "How do I check the age of my tyres?", answer: "Check the 4-digit DOT stamp on the sidewall—for example, 1822 means week 18 of 2022." }
+      { question: "How do I check the age of my tyres?", answer: "Check the 4-digit DOT stamp on the sidewall - for example, 1822 means week 18 of 2022." }
     ]
   },
   {

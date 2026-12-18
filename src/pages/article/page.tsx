@@ -111,7 +111,7 @@ export default function ArticlePage() {
           {/* CTA */}
           <div className="mt-10 p-6 bg-emerald-600 text-white rounded-xl text-center">
             <h3 className="text-lg font-black text-white mb-2">Need Mobile Tyre Fitting?</h3>
-            <p className="text-red-100 text-sm mb-4">We come to your home, office or roadside  -  anywhere in Edinburgh and Central Scotland.</p>
+            <p className="text-red-100 text-sm mb-4">We come to your home, office or roadside - anywhere in Edinburgh and Central Scotland.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
                 href="tel:0131 322 1736"

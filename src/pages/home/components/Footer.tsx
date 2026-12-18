@@ -52,7 +52,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">
-              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you  -  home,
+              Professional mobile tyre fitting across Edinburgh and surrounding areas. We come to you - home,
               office or roadside. Fast, reliable and fully insured.
             </p>
 

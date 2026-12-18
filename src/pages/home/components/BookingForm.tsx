@@ -21,7 +21,7 @@ export default function BookingForm() {
             <div className="flex flex-col gap-5">
               {[
                 { icon: "ri-phone-line", label: "Phone", value: "0131 322 1736" },
-                { icon: "ri-map-pin-2-line", label: "Depot", value: "24/7 Mobile Service  -  Edinburgh & The Lothians" },
+                { icon: "ri-map-pin-2-line", label: "Depot", value: "24/7 Mobile Service - Edinburgh & The Lothians" },
                 { icon: "ri-time-line", label: "Hours", value: "Open 24 / 7" },
               ].map((item) => (
                 <div key={item.label} className="flex items-center gap-4">
@@ -44,7 +44,7 @@ export default function BookingForm() {
             </div>
             <h3 className="text-xl font-bold text-gray-900 mb-2">Call to Book</h3>
             <p className="text-gray-500 text-sm mb-8 max-w-xs mx-auto">
-              Speak to a real person. No forms, no waiting  -  just fast, friendly service.
+              Speak to a real person. No forms, no waiting - just fast, friendly service.
             </p>
 
             <a

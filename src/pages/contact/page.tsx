@@ -118,7 +118,7 @@ const schema = {
           "@type": "Review",
           author: { "@type": "Person", "name": "Nicola Fraser" },
           reviewRating: { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-          reviewBody: "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on  -  nearly GBP 60 cheaper than Kwik Fit.",
+          reviewBody: "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on - nearly GBP 60 cheaper than Kwik Fit.",
           datePublished: "2026-07-09",
         },
         {
@@ -178,7 +178,7 @@ export default function ContactPage() {
             Get In Touch
           </h1>
           <p className="text-gray-400 text-sm md:text-base max-w-xl leading-relaxed">
-            Whether you need a quote, want to book a fitting, or have a question about our services  -  we are here to help. Give us a call and speak directly to our team.
+            Whether you need a quote, want to book a fitting, or have a question about our services - we are here to help. Give us a call and speak directly to our team.
           </p>
         </div>
       </section>
@@ -292,7 +292,7 @@ export default function ContactPage() {
             Love Our Service? Let Others Know!
           </h2>
           <p className="text-gray-500 text-sm md:text-base max-w-lg mx-auto mb-3">
-            Your review helps fellow Glaswegians find a reliable mobile tyre fitter  -  and it means the world to our small team.
+            Your review helps fellow Glaswegians find a reliable mobile tyre fitter - and it means the world to our small team.
           </p>
 
           {/* Star display */}

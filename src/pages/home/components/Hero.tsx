@@ -28,7 +28,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-white/75 text-lg md:text-xl font-light mb-10 leading-relaxed max-w-lg">
-            Professional mobile tyre fitting across Edinburgh and Central Scotland  -  wherever you are. No waiting, no
+            Professional mobile tyre fitting across Edinburgh and Central Scotland - wherever you are. No waiting, no
             garage visit needed. We come to your home, office or roadside.
           </p>
 

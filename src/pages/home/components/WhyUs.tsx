@@ -18,7 +18,7 @@ const reasons = [
   {
     icon: "ri-price-tag-3-line",
     title: "Transparent Pricing",
-    desc: "No hidden charges. The price we quote is the price you pay  -  every time.",
+    desc: "No hidden charges. The price we quote is the price you pay - every time.",
   },
   {
     icon: "ri-shield-check-line",
@@ -43,7 +43,7 @@ export default function WhyUs() {
               <span className="text-emerald-400">Effortless.</span>
             </h2>
             <p className="text-gray-500 text-base leading-relaxed max-w-md">
-              King Mobile Tyres was founded with one mission  -  to take the hassle out of
+              King Mobile Tyres was founded with one mission - to take the hassle out of
               getting new tyres. No queuing, no waiting rooms, no wasted journeys.
               Just professional fitting at a time and place that suits you.
             </p>

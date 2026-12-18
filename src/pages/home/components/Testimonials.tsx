@@ -4,7 +4,7 @@ const googleReviews = [
     location: "Dennistoun, Edinburgh",
     rating: 5,
     date: "2 weeks ago",
-    text: "Had a blowout on the M8 near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. The lad was dead professional  -  had the spare on and gave me solid advice about getting a permanent replacement sorted. Proper lifesaver, can't thank them enough.",
+    text: "Had a blowout on the M8 near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. The lad was dead professional - had the spare on and gave me solid advice about getting a permanent replacement sorted. Proper lifesaver, can't thank them enough.",
     initials: "AM",
   },
   {
@@ -12,7 +12,7 @@ const googleReviews = [
     location: "Shawlands, Edinburgh",
     rating: 5,
     date: "1 month ago",
-    text: "Booked through the website on Sunday night and they came to my flat in Shawlands first thing Monday. Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on  -  nearly GBP 60 cheaper than Kwik Fit quoted me. Will absolutely use again.",
+    text: "Booked through the website on Sunday night and they came to my flat in Shawlands first thing Monday. Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on - nearly GBP 60 cheaper than Kwik Fit quoted me. Will absolutely use again.",
     initials: "NF",
   },
   {
@@ -20,7 +20,7 @@ const googleReviews = [
     location: "Pollokshields, Edinburgh",
     rating: 5,
     date: "3 weeks ago",
-    text: "Runs a small courier business with 4 vans. Slick handles all our tyre work now  -  they come to our yard in Pollokshields, do all the vehicles in one go, and the invoicing is dead simple. Saved us hours of downtime compared to taking each van to a garage. Top service.",
+    text: "Runs a small courier business with 4 vans. Slick handles all our tyre work now - they come to our yard in Pollokshields, do all the vehicles in one go, and the invoicing is dead simple. Saved us hours of downtime compared to taking each van to a garage. Top service.",
     initials: "RS",
   },
   {
@@ -28,7 +28,7 @@ const googleReviews = [
     location: "North Berwick, Edinburgh",
     rating: 5,
     date: "2 months ago",
-    text: "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room. Fitter was lovely, really tidy work. Highly recommend to anyone.",
+    text: "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient - didn't have to take time off or sit in a waiting room. Fitter was lovely, really tidy work. Highly recommend to anyone.",
     initials: "MD",
   },
   {
@@ -36,7 +36,7 @@ const googleReviews = [
     location: "Tranent, Edinburgh",
     rating: 4,
     date: "1 month ago",
-    text: "Good solid service. Came out to Tranent within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted in the van  -  but the alternative they fitted is absolutely fine and the price was fair. Would call them again.",
+    text: "Good solid service. Came out to Tranent within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted in the van - but the alternative they fitted is absolutely fine and the price was fair. Would call them again.",
     initials: "CB",
   },
   {

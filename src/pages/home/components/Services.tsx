@@ -2,7 +2,7 @@ const services = [
   {
     title: "Emergency Roadside Fitting",
     description:
-      "Broken down or suffered a blowout? Our rapid-response team reaches you fast  -  wherever you are across Edinburgh and Central Scotland.",
+      "Broken down or suffered a blowout? Our rapid-response team reaches you fast - wherever you are across Edinburgh and Central Scotland.",
     icon: "ri-roadster-line",
     features: ["Available 7 days a week", "Rapid response dispatch", "All major roads covered"],
   },

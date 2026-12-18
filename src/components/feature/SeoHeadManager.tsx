@@ -91,7 +91,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Our Edinburgh Depot | King Mobile Tyres",
       description:
-        "Visit King Mobile Tyres at our Edinburgh depot on 24/7 Mobile Service  -  Edinburgh & The Lothians. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit King Mobile Tyres at our Edinburgh depot on 24/7 Mobile Service - Edinburgh & The Lothians. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
         "tyre fitting Edinburgh depot, tyre shop Edinburgh, King Mobile Tyres location, Edinburgh tyre centre",
       canonical: `${SITE_URL}/locations`,

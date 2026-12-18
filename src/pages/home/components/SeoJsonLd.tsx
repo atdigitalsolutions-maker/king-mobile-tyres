@@ -60,7 +60,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Home Mobile Tyre Fitting",
-            "description": "Tyre fitting at your home in Edinburgh  -  no need to visit a garage."
+            "description": "Tyre fitting at your home in Edinburgh - no need to visit a garage."
           }
         },
         {
@@ -130,7 +130,7 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Margaret Docherty" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room.",
+        "reviewBody": "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient - didn't have to take time off or sit in a waiting room.",
         "datePublished": "2026-06-14"
       },
       {
@@ -171,7 +171,7 @@ const schemas = [
         "name": "What areas of Edinburgh do you cover for mobile tyre fitting?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We cover all of Edinburgh  -  City Centre, West End, East End, South Side and Portobello  -  plus Livingston, Bathgate, Linlithgow, Broxburn, Dalkeith, Bonnyrigg, Penicuik and across Central Scotland."
+          "text": "We cover all of Edinburgh - City Centre, West End, East End, South Side and Portobello - plus Livingston, Bathgate, Linlithgow, Broxburn, Dalkeith, Bonnyrigg, Penicuik and across Central Scotland."
         }
       },
       {
@@ -195,7 +195,7 @@ const schemas = [
         "name": "Do you offer emergency roadside tyre fitting in Edinburgh?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Edinburgh and Central Scotland. If you have a blowout or puncture, call 0131 322 1736 and we will come to you  -  day or night."
+          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Edinburgh and Central Scotland. If you have a blowout or puncture, call 0131 322 1736 and we will come to you - day or night."
         }
       }
     ]
